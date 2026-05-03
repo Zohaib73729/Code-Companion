@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "8ytB0-UXt4gaWgoq6n3Fg"
+uri = "file://artifacts/ecommerce-dsa/public/images/electronics.png"
+type = "image"
+title = "Smartphone electronics product photo"
+
+[[generated]]
+id = "jWtT1CfCQ7dn6rIiTyRHG"
+uri = "file://artifacts/ecommerce-dsa/public/images/clothing.png"
+type = "image"
+title = "Premium hoodie clothing photo"
+
+[[generated]]
+id = "2YypembbG6BqABeA1jC9o"
+uri = "file://artifacts/ecommerce-dsa/public/images/books.png"
+type = "image"
+title = "Hardcover book product photo"
+
+[[generated]]
+id = "x8UrKRz_jfqDyO6uqn_r0"
+uri = "file://artifacts/ecommerce-dsa/public/images/home.png"
+type = "image"
+title = "Modern ceramic mug photo"
+
+[[generated]]
+id = "2FexJ2tTvZVmLKYUpnY4o"
+uri = "file://artifacts/ecommerce-dsa/public/images/sports.png"
+type = "image"
+title = "Yoga mat sports product photo"
+
+[[generated]]
+id = "lz9X2d81SAK6EdFgPgJ7A"
+uri = "file://artifacts/ecommerce-dsa/public/images/toys.png"
+type = "image"
+title = "Wooden block toys photo"

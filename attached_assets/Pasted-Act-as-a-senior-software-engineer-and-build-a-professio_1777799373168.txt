@@ -1,0 +1,80 @@
+Act as a senior software engineer and build a professional-level Data Structures & Algorithms project in C++ titled "E-Commerce Application".
+
+Project Requirements:
+
+1. Core Objective:
+Develop a fully functional console-based E-Commerce system using C++ that demonstrates strong implementation of Data Structures and Algorithms concepts.
+
+2. Features to Implement:
+
+User Module:
+- User Registration and Login system
+- Password validation and authentication
+- Store users using appropriate data structures (e.g., linked list or vector)
+
+Product Module:
+- Add, delete, update, and display products
+- Each product should have ID, name, price, stock quantity
+- Use structures/classes for product modeling
+
+Cart System:
+- Add to cart, remove from cart, update quantity
+- Use dynamic data structures (e.g., linked list or vector)
+- Calculate total price dynamically
+
+Search & Sorting:
+- Implement product searching (Linear Search / Binary Search)
+- Implement sorting (Quick Sort / Merge Sort) based on price or name
+
+Order System:
+- Place order and generate bill
+- Store order history using stack or queue
+
+Admin Panel:
+- Admin login
+- Manage products (CRUD operations)
+- View all orders
+
+3. Data Structures to Use:
+- Arrays / Vectors
+- Linked Lists
+- Stack (for order history or undo)
+- Queue (for order processing)
+- Trees or Maps (optional advanced feature for fast lookup)
+
+4. File Handling:
+- Store user, product, and order data in files
+- Load data on program start and save on exit
+
+5. Algorithms:
+- Searching: Linear and Binary Search
+- Sorting: Quick Sort / Merge Sort
+- Optional: Hashing for fast access
+
+6. Optional Backend Integration (Advanced):
+- Connect C++ with MySQL database (if possible)
+- Or simulate database using file handling
+
+7. Code Requirements:
+- Modular design (use multiple functions and/or classes)
+- Follow OOP principles (Encapsulation, Abstraction)
+- Clean, readable, and well-commented code
+- Use header files and separate implementation files
+
+8. User Interface:
+- Console-based interactive menu system
+- Clear navigation (User / Admin / Exit)
+- Proper input validation
+
+9. Bonus Features (if possible):
+- Discount system
+- Payment simulation
+- Wishlist feature
+
+10. Deliverables:
+- Complete C++ source code
+- README file explaining features and how to run
+- Sample test data
+
+Goal:
+The project should clearly demonstrate strong understanding of Data Structures, Algorithms, and real-world problem-solving in a professional way suitable for a university final project.
